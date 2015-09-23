@@ -1,0 +1,1 @@
+_(This forked version of osTicket is used on an internal server. Consequently, no links are available)_
