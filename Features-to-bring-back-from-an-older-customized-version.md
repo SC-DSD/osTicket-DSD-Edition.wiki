@@ -23,5 +23,4 @@
 * Available publishers
 
 ## Reporting
-* Necessary?
-* * Likely, however not a priority.
+* Necessary? (Likely, however not a priority)
