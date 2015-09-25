@@ -13,7 +13,8 @@
 * QA status
 * Preview link due date
 * Auto-refresh notification for incoming pending assignment tickets
-
+* Close ticket from a button, not a select option
+* All tickets tab
 
 ## Calendars
 * Due dates calendar
